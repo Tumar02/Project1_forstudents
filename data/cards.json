@@ -1,0 +1,14 @@
+[
+  {
+    "img": "../images/nana.jpg",
+    "title": "Nana"
+  },
+  {
+    "img": "../images/cat.jpg",
+    "title": "Cat"
+  },
+  {
+    "img": "../images/japan.jpg",
+    "title": "Japan"
+  }
+]
